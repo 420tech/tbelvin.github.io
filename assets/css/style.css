@@ -1,0 +1,51 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #222;
+}
+header, footer {
+  background: #fff;
+  padding: 1em;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+}
+nav a {
+  margin: 0 1em;
+  text-decoration: none;
+  color: #0077cc;
+}
+.hero {
+  background: #e3eafc;
+  padding: 2em;
+  border-radius: 8px;
+  margin: 2em 0;
+}
+.featured-apps, .apps-list {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+.app {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 1em;
+  width: 250px;
+}
+.blog-list article {
+  background: #fff;
+  margin-bottom: 1em;
+  padding: 1em;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+@media (max-width: 600px) {
+  .featured-apps, .apps-list {
+    flex-direction: column;
+    gap: 1em;
+  }
+  .app {
+    width: 100%;
+  }
+}
